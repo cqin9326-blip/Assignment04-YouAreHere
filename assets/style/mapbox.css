@@ -1,0 +1,144 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #0f0f0f;
+  color: #e0e0e0;
+  text-align: center;
+  min-height: 100vh;
+}
+
+.navbar {
+  width: 100%;
+  padding: 18px 40px;
+  display: flex;
+  align-items: center;
+}
+
+nav {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  padding-right: 40px;
+}
+
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #4da6ff;
+}
+
+nav a {
+  margin: 0 18px;
+  text-decoration: none;
+  color: #cccccc;
+  font-size: 17px;
+}
+
+.login-btn {
+  background-color: #4da6ff;
+  color: black;
+  padding: 8px 18px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.login-btn:hover {
+  background-color: #76c0ff;
+}
+
+.banner {
+  padding: 50px 20px;
+  background-color: #1a1a1a;
+}
+
+.banner-img {
+  width: 92%;
+  height: 700px;
+  background-color: #2a2a2a;
+  border-radius: 10px;
+  margin: 0 auto 25px auto;
+}
+
+.banner-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 90%;
+}
+
+.banner h1 {
+  font-size: 42px;
+  color: #4da6ff;
+}
+
+.banner p {
+  font-size: 19px;
+  color: #bbbbbb;
+}
+
+.track-btn {
+  padding: 12px 28px;
+  background-color: #4da6ff;
+  color: black;
+  font-size: 18px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: 0.2s;
+}
+
+.track-btn:hover {
+  background-color: #76c0ff;
+}
+
+#status {
+  margin-top: 12px;
+  font-size: 18px;
+  color: #dcdcdc;
+}
+
+#coords-box {
+  margin-top: 12px;
+  display: none;
+  padding: 10px 20px;
+  background: #2b2b2b;
+  border-radius: 10px;
+  color: #e6e6e6;
+  font-size: 16px;
+}
+
+#map {
+  width: 90%;
+  height: 420px;
+  margin: 30px auto;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.footer {
+  width: 100%;
+  background-color: #141414;
+  padding: 8px 0;
+  margin-top: 50px;
+  color: #ffff;
+  border-top: 1px solid #333;
+  position: relative;
+  bottom: 0;
+  margin-top: auto;
+}
+
+.footer-content {
+  text-align: center;
+  font-size: 14px;
+  line-height: 1.6;
+}

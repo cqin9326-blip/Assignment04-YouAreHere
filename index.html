@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="author" content="Cunwei Qin">
+        <meta name="description" content="Cookies">
+        <meta name="keywords" content="html, css, web, web development, javascript">
+        <title>QuickBite Delivery</title>
+
+        <link rel="stylesheet" href="https://api.mapbox.com/mapbox-gl-js/v3.17.0-beta.1/mapbox-gl.css">
+        <link rel="stylesheet" href="https://api.mapbox.com/mapbox-gl-js/plugins/mapbox-gl-directions/v4.1.1/mapbox-gl-directions.css">
+        <script src="https://api.mapbox.com/mapbox-gl-js/v3.17.0-beta.1/mapbox-gl.js" defer></script>
+        <script src="https://api.mapbox.com/mapbox-gl-js/plugins/mapbox-gl-directions/v4.1.1/mapbox-gl-directions.js" defer></script>
+
+        <link rel="stylesheet" href="./assets/style/mapbox.css">
+        <script src="./assets/script/app.js" defer></script>
+    </head>
+
+<body>
+    <header class="navbar">
+        <div class="logo">QuickBite</div>
+        <nav>
+          <a href="#">About</a>
+          <a href="#">Contact</a>
+          <button class="login-btn">Login</button>
+        </nav>
+    </header>
+
+
+    <section class="banner">
+        
+        <div class="banner-img">
+        <img src="./assets/media/Banner.png" alt="Food Delivery Banner">
+        </div>
+
+        <h1>Track Your Delivery</h1>
+        <p>————Track your delivery like a spy, your food is now a mission.</p>
+
+        <button id="locate-btn" class="track-btn">🍔Track Now🍔</button>
+        <div id="status"></div>
+        
+        <div id="coords-box">
+            <div id="coords"></div>
+        </div>
+
+    </section>
+
+  <div id="map"></div>
+
+  <footer class="footer">
+  <div class="footer-content">
+    <p>© 2025 QuickBite Delivery. All rights reserved.</p>
+    <p class="footer-links"></p>
+  </div>
+  </footer>
+
+</body>
+</html>
